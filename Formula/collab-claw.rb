@@ -1,8 +1,8 @@
 class CollabClaw < Formula
   desc "Pair-program with one Claude across multiple laptops"
   homepage "https://github.com/sankalpgunturi/collab-claw"
-  url "https://github.com/sankalpgunturi/collab-claw/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "71e308058052d8bb516c8a2f14960e662c626f2d3e8044415b55dc88a0183ff5"
+  url "https://github.com/sankalpgunturi/collab-claw/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "c36bd14e9989c3ff28ef0bebbadf5ead3dc7e2f17b2b89686ef81401bce53155"
   license "MIT"
 
   depends_on "node"
